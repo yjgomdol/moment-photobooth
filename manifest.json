@@ -1,0 +1,1 @@
+{"name": "모먼트 학교 포토부스", "short_name": "모먼트", "start_url": "./", "display": "standalone", "background_color": "#151f2b", "theme_color": "#151f2b", "lang": "ko", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}]}
